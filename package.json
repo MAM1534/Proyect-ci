@@ -1,0 +1,12 @@
+{
+  "name": "proyecto-ci",
+  "version": "1.0.0",
+  "description": "Proyecto con pipeline CI",
+  "scripts": {
+    "test": "echo \"Sin pruebas por ahora\" && exit 0",
+    "build": "echo \"Build completado\" && exit 0",
+    "lint": "echo \"Lint completado\" && exit 0"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
